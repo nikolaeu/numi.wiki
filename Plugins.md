@@ -1,5 +1,3 @@
-# Plugins
-
 You can use JavaScript extensions to add global variables, custom units or functions. Right now only limited set of API is available via JavaScript, but the plan is to open as much API as possible.
 
 ## Table of Contents
