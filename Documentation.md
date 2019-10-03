@@ -315,14 +315,20 @@ Numi does not modify imported files until you explicitly export them. All export
 
 You can use JavaScript to extend Numi functionality with custom global variables, units or functions. More information available on [GitHub](https://github.com/nikolaeu/NumiKit).
 
-<!-- block -->
+## Alfred integration
 
-<a name="alfred"></a>
-## [Alfred integration](#alfred)
+You can use Numi with [Alfred](https://alfredapp.com) for quick calculations. Just type `numi`, <kbd>n</kbd> or <kbd>=</kbd> in front of your expressions in Alfred. Please note, time zones functionality is not available via integration.
 
-[Alfred](https://www.alfredapp.com) is a popular productivity app for quick textual actions. In order to calculate via Numi in Alfred, you have to install [Numi workflow](https://github.com/nikolaeu/Numi-extensions/releases/) first and enable Alfred integration in Numi preferences.
+First you will need to install the [Numi workflow](https://github.com/nikolaeu/Numi-extensions/releases/download/1.2.1/Numi.alfredworkflow), and enable Alfred integration in Numi preferences. The workflow can also be installed easily with [Homebrew](http://brew.sh)-[alfred](https://github.com/danielbayley/homebrew-alfred):
 
-To use workflow make sure Numi is running. Prefix your calculations with `n`, for example, `n (20% of 45)/12` or `n $20 in Euro`. Please note, time zones functionality is not available via integration.
+```sh
+brew tap danielbayley/alfred
+brew cask install alfred-numi
+```
+
+For the LaunchBar extension please refer to [https://github.com/Rahlir/NumiLaunchbar](https://github.com/Rahlir/NumiLaunchbar).
+
+![gif](http://numi.app/gif/alfred.gif)
 
 <!-- block -->
 
