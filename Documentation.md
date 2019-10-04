@@ -307,36 +307,3 @@ Use hash symbol at the beginning of the line to make a header. If you want to co
 ## [Import & Export](#export)
 
 Numi does not modify imported files until you explicitly export them. All exported files have .numi extension. You can open .numi files with any text editor since Numi uses plain text and UTF-8 encoding to store files.
-
-<!-- block -->
-
-<a name="extensions"></a>
-## [Extensions](#extensions)
-
-You can use JavaScript to extend Numi functionality with custom global variables, units or functions. More information available on [GitHub](https://github.com/nikolaeu/NumiKit).
-
-## Alfred integration
-
-You can use Numi with [Alfred](https://alfredapp.com) for quick calculations. Just type `numi`, <kbd>n</kbd> or <kbd>=</kbd> in front of your expressions in Alfred. Please note, time zones functionality is not available via integration.
-
-First you will need to install the [Numi workflow](https://github.com/nikolaeu/Numi-extensions/releases/download/1.2.1/Numi.alfredworkflow), and enable Alfred integration in Numi preferences. The workflow can also be installed easily with [Homebrew](http://brew.sh)-[alfred](https://github.com/danielbayley/homebrew-alfred):
-
-```sh
-brew tap danielbayley/alfred
-brew cask install alfred-numi
-```
-
-For the LaunchBar extension please refer to [https://github.com/Rahlir/NumiLaunchbar](https://github.com/Rahlir/NumiLaunchbar).
-
-![gif](http://numi.app/gif/alfred.gif)
-
-<!-- block -->
-
-<a name="translation"></a>
-## [Translation](#translation)
-
-Anyone can participate in translation process. 
-
-* [Sign up](https://nikolaeu.oneskyapp.com/translate/sign/up) on the One Sky translation service
-* [Take a look](https://nikolaeu.oneskyapp.com/collaboration) at current state of translation for your language. Can't find it there? [Contact us](mailto:mail@numi.app?Subject=Translation)
-* Start translating. You can filter for all untranslated phrases in interface, for example. 
