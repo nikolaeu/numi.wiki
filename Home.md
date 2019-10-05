@@ -1,4 +1,4 @@
-* [App Documentation](../../wiki/Documentation)
-* [Alfred Integration](../../wiki/Alfred-Integration)
-* [Plugins](../../wiki/Plugins)
-* [Translation](../../wiki/Translation)
+* [App Documentation](../Documentation)
+* [Alfred Integration](../Alfred-Integration)
+* [Plugins](../Plugins)
+* [Translation](../Translation)
