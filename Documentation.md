@@ -1,5 +1,4 @@
-<a name="conversion"></a>
-<h2 class="first"><a href="#conversion">Unit Conversion</a></h2>
+## Unit Conversion
 
 With `in (into, as, to)` you can convert one unit into another. Numi will automatically convert units to perform operations if it's needed during conversion.
 	
@@ -7,8 +6,7 @@ With `in (into, as, to)` you can convert one unit into another. Numi will automa
 	$30 CAD + 5 USD - 7EUR
 
 
-<a name="timezone"></a>
-## [Time Zone Conversion](#timezone)
+## Time Zone Conversion
 
 Use `time` or `now` function to get time in your time zone. You can prefix this functions with time zone location (or use `in` with time zone suffix) to get current time for specified location. Results are always in sync with global time, so, at any point of time you will get the right time.
 
@@ -20,13 +18,9 @@ It's also possible to convert specific time or date from one time zone into anot
 	Time in Madrid
 	2:30 pm HKT in Berlin
 
-<p class="activation">App activation required for the time zone support</p>
+> App activation required for the time zone support
 
-
-<!-- block -->
-
-<a name="operations"></a>
-## [Operations](#operations)
+## Operations
 
 You can use sign and word operators. Several expressions might be stacked together. Notice, expressions will be multiplied if used in parentheses one after another.
 
@@ -51,10 +45,8 @@ You can use sign and word operators. Several expressions might be stacked togeth
 
 </table>
 
-<!-- block -->
 
-<a name="numbers"></a>
-## [Numbers](#numbers)
+## Numbers
 
 Besides decimal numeral system, it is possible to use numbers in binary, octal or hexadecimal form using appropriate prefix: `0b`, `0o` and `0x`. You can use `sci` or `scientific` to format results in scientific notation.
 
@@ -62,19 +54,14 @@ Besides decimal numeral system, it is possible to use numbers in binary, octal o
 	0o1435343 in hex
 	5 300 in sci
 
-<!-- block -->
 
-<a name="currency"></a>
-## [Currency](#currency)
+## Currency
 
 You can use [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) codes for currency (like USD, RUB, CAD etc). You can also use common currency names and signs, like `$` for the US dollars, `roubles` for Russian roubles, or `€` for Euro. Numi updates currency rates several times a day using [open exchange rates](https://openexchangerates.org) service. Numi also supports a huge list of cryptocurrencies with hourly rates updates.
 
-<p class="activation">App activation required for the cryptocurrency support</p>
+> App activation required for the cryptocurrency support
 
-<!-- block -->
-
-<a name="percentage"></a>
-## [Percentage](#percentage)
+## Percentage
 
 In addition to general percentage operations like adding or subtracting percent of value (`$10 - 40%`), you also can use additional operations:
 
@@ -95,10 +82,7 @@ In addition to general percentage operations like adding or subtracting percent 
 
 </table>
 
-<!-- block -->
-
-<a name="scales"></a>
-## [Scales](#scales)
+## Scales
 
 Scales used for shorter form of writing big numbers. Please note that one-letter scales are case-sensitive, since `m` used for meters, and `K` used for Kelvins. Supported scales: thousands (`k`, `thousand`), millions (`M`, `million`), billions (`billion`).
 
@@ -107,10 +91,7 @@ Scales used for shorter form of writing big numbers. Please note that one-letter
 	2M eur
 
 
-<!-- block -->
-
-<a name="variables"></a>
-## [Variables](#variables)
+## Variables](#variables)
 
 You can declare variables and reuse them using the `=` operator. Please note some characters and keywords cannot be used as a variable. For example, `K` might be used as a temperature unit in Kelvin. Variable names should not contain whitespaces or special characters, and should not start with number:
 
@@ -119,10 +100,8 @@ You can declare variables and reuse them using the `=` operator. Please note som
 	v times 7 - v2
 	v += $10
 
-<!-- block -->
 
-<a name="constants"></a>
-## [Constants](#constants)
+## Constants
 
 <table>
 <thead><tr><th width="60%"> Description </th> <th> Value </th> </tr></thead>
@@ -132,10 +111,8 @@ You can declare variables and reuse them using the `=` operator. Please note som
 
 </table>
 
-<!-- block -->
 
-<a name="functions"></a>
-## [Functions](#functions)
+## Functions
 By default trigonometrical functions uses parameters in radians. 
 
 <table>
@@ -162,10 +139,8 @@ By default trigonometrical functions uses parameters in radians.
 <tr><td>Hyperbolic tangent</td> <td>tanh</td> <td>tanh 11</td> </tr>
 </table>
 
-<!-- block -->
 
-<a name="css"></a>
-## [CSS](#css)
+## CSS
 
 Numi supports several CSS units: pixels (px), points (pt), em. Em is set to 16 px by default, but you can assign different value to it. Conversion from screen units to other length units performed using pixel per inch value (ppi). By default `ppi` is set to 96 pixels, which mean in every inch there're 96 pixels. You can set custom value for `ppi`.
 
@@ -176,20 +151,18 @@ Numi supports several CSS units: pixels (px), points (pt), em. Em is set to 16 p
 	ppi = 326
 	1 cm in px = 128,35 px
 
-<!-- block -->
 
-<a name="prev"></a>
-## [Previous Result](#prev)
+
+## Previous Result
 
 Use `prev` token to use result from previous line:
 
 	Cost: $20 + 56 EUR
 	Discounted: prev - 5% discount
 
-<!-- block -->
 
-<a name="sum"></a>
-## [Sum](#sum)
+
+## Sum
 
 You can calculate sum of all lines above (until empty line) using `sum` ( `total` ) operator. 
 
@@ -197,10 +170,9 @@ You can calculate sum of all lines above (until empty line) using `sum` ( `total
 	Line 2: $15
 	Result: sum
 
-<!-- block -->
 
-<a name="avg"></a>
-## [Average](#avg)
+
+## Average
 
 You can calculate an average of all lines above (until empty line) using `average` ( `avg` ) operator. 
 
@@ -208,10 +180,9 @@ You can calculate an average of all lines above (until empty line) using `averag
 	Line 2: $20
 	Result: average
 
-<!-- block -->
 
-<a name="units"></a>
-## [SI prefixes](#si)
+
+## SI prefixes
 
 SI-based units support all [SI prefixes](https://en.wikipedia.org/wiki/Metric_prefix), both short and long form. Note that SI prefixes are case-sensitive. For example, use `MB` for megabytes, not mB:
 
@@ -220,26 +191,22 @@ SI-based units support all [SI prefixes](https://en.wikipedia.org/wiki/Metric_pr
 	3 GB
 
 
-<a name="time"></a>
-## [Date & Time](#time)
+## Date & Time
 
 To make time calculations more straightforward, 1 year is equal to 365 days, and 1 month equal to 1/12 of the year. In cases where results give non-integer value, round functions might be used to make an integer. Supported units: Second, minute, hour, day, week, month, year. Use `fromunix` function to convert timestamp into dates.
 
 	round(1 month in days) 
 	fromunix(1446587186)
 
-<a name="temperature"></a>
-## [Temperature](#temperature)
+## Temperature
 
 Supported units: kelvin, celsius, fahrenheit
 
-<a name="length"></a>
-## [Length](#length)
+## Length
 
 Supported units: meter, mil, points, lines, inch, hand, foot, yard, rod, chain, furlong, mile, cable, nautical mile, league. Note, since `in` used as a conversion operator, you cannot use it for inches. 
 
-<a name="area"></a>
-## [Area](#area)
+## Area
 
 Supported units: hectare, are, acre and all "squared" length units. Use `square` or `sq` prefix for this case.
 
@@ -248,8 +215,7 @@ Supported units: hectare, are, acre and all "squared" length units. Use `square`
 	11 sqm
 
 
-<a name="volume"></a>
-## [Volume](#volume)
+## Volume
 
 Supported units: Pint, quart, gallon, tea spoon, table spoon, cup. It is possible to use all length units with `cubic`, `cu` or `cb` prefix.
 
@@ -257,25 +223,20 @@ Supported units: Pint, quart, gallon, tea spoon, table spoon, cup. It is possibl
 	30 cubic inches
 	11 cbm
 
-<a name="weight"></a>
-## [Weight](#weight)
+## Weight
 
 Supported units: gram, tonne, carat, centner, pound, stone, ounce.
 
-<a name="angular"></a>
-## [Angular](#angular)
+## Angular
 
 Supported units: radians, degree. You can use both as text form of unit (radians, degrees) as sign. For example, 45 °
 
-<a name="data"></a>
-## [Data](#data)
+## Data
 
 Bytes multiplies contain 1000 bytes. If you need 1024 multiplier, use [kibibytes](https://en.wikipedia.org/wiki/Kibibyte). Please note lowercase `b` is used for bits, and uppercase `B` for bytes.
 
-<!-- block -->
 
-<a name="format"></a>
-## [Format](#format)
+## Format
 
 Use hash symbol at the beginning of the line to make a header. If you want to comment part of the line, use double quotes. To comment all line, use double slash. Use colon to make a label (label will not be evaluated).
 
@@ -284,11 +245,8 @@ Use hash symbol at the beginning of the line to make a header. If you want to co
 	// This is comment
 	Price: $11 + $34.45
 
-<!-- block -->
 
-<a name="shortcuts"></a>
-
-## [Shortcuts](#shortcuts)
+## Shortcuts
 
 <table>
 <tr><td width="80%">Surround with parentheses</td> <td>⇧⌘0</td> </tr>
@@ -301,9 +259,21 @@ Use hash symbol at the beginning of the line to make a header. If you want to co
 <tr><td>Print</td> <td>⌘P</td> </tr>
 </table>
 
-<!-- block -->
-
-<a name="export"></a>
-## [Import & Export](#export)
+## Import & Export
 
 Numi does not modify imported files until you explicitly export them. All exported files have .numi extension. You can open .numi files with any text editor since Numi uses plain text and UTF-8 encoding to store files.
+
+## Alfred
+
+You can use Numi with [Alfred](https://alfredapp.com) for quick calculations. Just type `numi`, <kbd>n</kbd> or <kbd>=</kbd> in front of your expressions in Alfred. Please note, time zones functionality is not available via integration.
+
+First you will need to install the [Numi workflow](https://github.com/nikolaeu/Numi-extensions/releases/download/1.2.1/Numi.alfredworkflow), and enable Alfred integration in Numi preferences. The workflow can also be installed easily with [Homebrew](http://brew.sh)-[alfred](https://github.com/danielbayley/homebrew-alfred):
+
+```sh
+brew tap danielbayley/alfred
+brew cask install alfred-numi
+```
+
+For the LaunchBar extension please refer to [https://github.com/Rahlir/NumiLaunchbar](https://github.com/Rahlir/NumiLaunchbar).
+
+![gif](http://numi.app/gif/alfred.gif)
