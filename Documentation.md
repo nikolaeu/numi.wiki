@@ -91,7 +91,7 @@ Scales used for shorter form of writing big numbers. Please note that one-letter
 	2M eur
 
 
-## Variables](#variables)
+## Variables
 
 You can declare variables and reuse them using the `=` operator. Please note some characters and keywords cannot be used as a variable. For example, `K` might be used as a temperature unit in Kelvin. Variable names should not contain whitespaces or special characters, and should not start with number:
 
