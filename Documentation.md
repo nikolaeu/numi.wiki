@@ -70,7 +70,7 @@ In addition to general percentage operations like adding or subtracting percent 
 
 <tr><td>Percentage value</td> <td>20% of $10</td> </tr>
 <tr><td>Adding percentage</td> <td>5% on $30</td> </tr>
-<tr><td>Substracting percentage</td>  <td>6% off 40 EUR</td> </tr>
+<tr><td>Subtracting percentage</td>  <td>6% off 40 EUR</td> </tr>
 
 <tr><td>Percentage value of one value relative to another</td> <td>$50 as a % of $100</td> </tr>
 <tr><td>Percentage addition of one value relative to another</td> <td>$70 as a % on $20</td> </tr>
@@ -78,7 +78,7 @@ In addition to general percentage operations like adding or subtracting percent 
 
 <tr><td>Value by percent part</td> <td>5% of what is 6 EUR</td> </tr>
 <tr><td>Value by percent addition</td> <td>5% on what is 6 EUR</td> </tr>
-<tr><td>Value by percent substraction</td>  <td>5% off what is 6 EUR</td> </tr>
+<tr><td>Value by percent subtraction</td>  <td>5% off what is 6 EUR</td> </tr>
 
 </table>
 
