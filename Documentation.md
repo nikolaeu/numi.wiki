@@ -18,8 +18,6 @@ It's also possible to convert specific time or date from one time zone into anot
 	Time in Madrid
 	2:30 pm HKT in Berlin
 
-> App activation required for the time zone support
-
 ## Operations
 
 You can use sign and word operators. Several expressions might be stacked together. Notice, expressions will be multiplied if used in parentheses one after another.
@@ -58,8 +56,6 @@ Besides decimal numeral system, it is possible to use numbers in binary, octal o
 ## Currency
 
 You can use [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) codes for currency (like USD, RUB, CAD etc). You can also use common currency names and signs, like `$` for the US dollars, `roubles` for Russian roubles, or `€` for Euro. Numi updates currency rates several times a day using [open exchange rates](https://openexchangerates.org) service. Numi also supports a huge list of cryptocurrencies with hourly rates updates.
-
-> App activation required for the cryptocurrency support
 
 ## Percentage
 
