@@ -81,4 +81,4 @@ numi.addFunction({ "id": "zum", "phrases": "zum" }, function(values) {
 
 ### Sample Extensions
 
-- [Fluid ounces](fluid-ounce.js)
+- [Fluid ounces](../../blob/master/plugins/sample.js)
