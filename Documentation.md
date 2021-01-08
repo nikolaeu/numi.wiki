@@ -94,7 +94,7 @@ You can declare variables and reuse them using the `=` operator. Please note som
 	v = $20
 	v2 = 5% 
 	v times 7 - v2
-	v += $10
+	v + $10
 
 
 ## Constants
