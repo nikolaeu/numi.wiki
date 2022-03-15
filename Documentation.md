@@ -59,7 +59,7 @@ You can use [ISO 4217](https://en.wikipedia.org/wiki/ISO_4217) codes for currenc
 
 ## Percentage
 
-In addition to general percentage operations like adding or subtracting percent of value (`$10 - 40%`), you also can use additional operations:
+In addition to general percentage operations like adding or subtracting percent of value (`$10 - 40%`), you also can use additional operations :
 
 <table>
 <thead><tr><th width="60%"> Operation </th> <th> Example </th> </tr></thead>
