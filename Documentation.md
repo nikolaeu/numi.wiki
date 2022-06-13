@@ -127,7 +127,7 @@ By default trigonometrical functions uses parameters in radians.
 <tr><td>Sine</td> <td>sin</td> <td>sin 45°</td> </tr>
 <tr><td>Cosine</td> <td>cos</td> <td>cos 3.45</td> </tr>
 <tr><td>Tangent</td> <td>tan</td> <td>tan 8</td> </tr>
-<tr><td>Arcsine</td> <td>arcsin</td> <td>arsin 30</td> </tr>
+<tr><td>Arcsine</td> <td>arcsin</td> <td>arcsin 30</td> </tr>
 <tr><td>Arccosine</td> <td>arccos</td> <td>arccos 85</td> </tr>
 <tr><td>Arctangent</td> <td>arctan</td> <td>arctan 9</td> </tr>
 <tr><td>Hyperbolic sine</td> <td>sinh</td> <td>sinh 3</td> </tr>
