@@ -16,4 +16,4 @@ You can also download the most recent CLI version manually from the [release pre
 
 ## Alfred integration
 
-New Alfred plugin can be downloaded from the [preview release](https://github.com/nikolaeu/numi/releases/tag/preview) page.
+New Alfred workflow for CLI can be downloaded from the [preview release](https://github.com/nikolaeu/numi/releases/tag/preview) page. Note, there's no need to enable Alfred integration in app preferences with the new plugin.
