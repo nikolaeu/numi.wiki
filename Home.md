@@ -1,4 +1,5 @@
 * [App Documentation](../wiki/Documentation)
 * [Alfred Integration](../wiki/Alfred-Integration)
+* [Numi CLI](../wiki/CLI)
 * [Plugins](../wiki/Plugins)
 * [Translation](../wiki/Translation)
