@@ -1,4 +1,4 @@
-| :warning: There's a [new version of Alfred plugin](https://github.com/nikolaeu/numi/wiki/CLI#alfred-integration) available based on experimental CLI support, which does not require running Numi app in the background. |
+| :warning: There's a [new version of Alfred plugin](https://github.com/nikolaeu/numi#numi-cli) available based on experimental CLI support, which does not require running Numi app in the background. |
 |-----------------------------------------|
 
 You can use Numi with [Alfred](https://alfredapp.com) for quick calculations. Just type `numi`, <kbd>n</kbd> or <kbd>=</kbd> in front of your expressions in Alfred. Please note, time zones functionality is not available via integration.
