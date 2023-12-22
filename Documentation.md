@@ -1,1 +1,0 @@
-[Documentation has been moved to readme](https://github.com/nikolaeu/numi#documentation).
