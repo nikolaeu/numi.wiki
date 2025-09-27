@@ -242,11 +242,13 @@ Numi does not modify imported files until you explicitly export them. All export
 
 ### Alfred
 
-You can use Numi with [Alfred](https://alfredapp.com) for quick calculations. Just type `numi`, <kbd>n</kbd> or <kbd>=</kbd> in front of your expressions in Alfred. Please note, time zones functionality is not available via integration.
+In order Alfred extension to work, you should install CLI version first ([follow installation steps here](https://github.com/nikolaeu/numi?tab=readme-ov-file#installation)). Run this command in terminal:
 
-First you will need to install the [Numi workflow](https://github.com/nikolaeu/Numi/releases/download/mac-3.20.4/Numi.alfredworkflow), and enable Alfred integration in Numi preferences.
+```
+curl -sSL https://s.numi.app/cli | sh
+```
 
-For the LaunchBar extension please refer to [https://github.com/Rahlir/NumiLaunchbar](https://github.com/Rahlir/NumiLaunchbar).
+Please download Alfred plugin here: [numi.alfredworkflow](https://cdn.numi.app/extensions/numi.alfredworkflow)
 
 ![gif](http://numi.app/gif/alfred.gif)
 
